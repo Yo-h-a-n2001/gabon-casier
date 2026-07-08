@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Déposer une demande - République Gabonaise</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="flag-strip"><span></span><span></span><span></span></div>
+  <div class="topline"><strong>Prototype institutionnel</strong> Les données restent dans le navigateur pour cette démonstration.</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/logo-gabon.svg" alt="Logo République Gabonaise">
+        <div><h1>République Gabonaise</h1><p>Service numérique du casier judiciaire</p></div>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a class="active" href="demande.html">Demande</a>
+        <a href="suivi.html">Suivi</a>
+        <a href="admin.html">Admin</a>
+        <a href="guide-utilisation.html">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <div>
+        <h3>Déposer une demande</h3>
+        <p>Le formulaire crée une référence unique. Pour une vraie version, les champs exacts devront être validés par le ministère compétent et protégés selon les règles de sécurité applicables.</p>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <div class="panel">
+        <div class="panel-title"><h3>Formulaire citoyen</h3><span>Référence automatique</span></div>
+        <form id="requestForm">
+          <fieldset>
+            <legend>Identité</legend>
+            <div class="row">
+              <label>Nom <input id="lastName" required autocomplete="family-name" placeholder="Ex : Mba"></label>
+              <label>Prénom <input id="firstName" required autocomplete="given-name" placeholder="Ex : Aline"></label>
+            </div>
+            <div class="row">
+              <label>Date de naissance <input id="birthDate" required type="date"></label>
+              <label>Lieu de naissance <input id="birthPlace" required placeholder="Ville / pays"></label>
+            </div>
+            <label>Nationalité <input id="nationality" required value="Gabonaise"></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Coordonnées</legend>
+            <div class="row">
+              <label>Courriel <input id="email" required type="email" autocomplete="email" placeholder="nom@email.com"></label>
+              <label>Téléphone <input id="phone" type="tel" autocomplete="tel" placeholder="+241 ..."></label>
+            </div>
+            <div class="row">
+              <label>Province
+                <select id="province" required>
+                  <option>Estuaire</option>
+                  <option>Haut-Ogooué</option>
+                  <option>Moyen-Ogooué</option>
+                  <option>Ngounié</option>
+                  <option>Nyanga</option>
+                  <option>Ogooué-Ivindo</option>
+                  <option>Ogooué-Lolo</option>
+                  <option>Ogooué-Maritime</option>
+                  <option>Woleu-Ntem</option>
+                </select>
+              </label>
+              <label>Commune / arrondissement <input id="commune" required placeholder="Ex : Libreville"></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Dossier</legend>
+            <div class="row">
+              <label>Motif
+                <select id="reason" required>
+                  <option>Emploi</option>
+                  <option>Concours administratif</option>
+                  <option>Dossier scolaire ou universitaire</option>
+                  <option>Visa / immigration</option>
+                  <option>Autre démarche administrative</option>
+                </select>
+              </label>
+              <label>Mode de réponse souhaité
+                <select id="delivery" required>
+                  <option>Notification courriel</option>
+                  <option>Retrait auprès du service compétent</option>
+                  <option>Courrier officiel</option>
+                </select>
+              </label>
+            </div>
+            <label>Observation
+              <textarea id="notes" placeholder="Ajoutez une précision utile. Ne saisissez pas de numéro sensible dans ce prototype."></textarea>
+            </label>
+          </fieldset>
+
+          <label class="checkbox">
+            <input required type="checkbox">
+            <span>Je confirme que les informations saisies sont exactes et que cette demande concerne ma propre situation ou une personne que je représente légalement.</span>
+          </label>
+
+          <button class="btn primary" type="submit">Enregistrer la demande</button>
+        </form>
+        <div id="result" class="result"></div>
+      </div>
+
+      <div class="side-stack">
+        <article class="card">
+          <h4>Ce que reçoit le citoyen</h4>
+          <p>Après dépôt, le citoyen reçoit une référence du type <strong>GAB-CJ-20260708-12345</strong>. Elle sert à consulter le statut du dossier.</p>
+        </article>
+        <article class="card">
+          <h4>Ce que voit l’administration</h4>
+          <p>La demande apparaît dans la page Admin avec les coordonnées, le motif, la province, le statut et un champ de réponse.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer><div class="footer-inner"><span>République Gabonaise · Prototype</span><span>Demande en ligne</span></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

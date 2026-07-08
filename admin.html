@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace responsable admin - République Gabonaise</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="flag-strip"><span></span><span></span><span></span></div>
+  <div class="topline"><strong>Prototype institutionnel</strong> Espace de traitement interne pour les responsables autorisés.</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/logo-gabon.svg" alt="Logo République Gabonaise">
+        <div><h1>République Gabonaise</h1><p>Service numérique du casier judiciaire</p></div>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="demande.html">Demande</a>
+        <a href="suivi.html">Suivi</a>
+        <a class="active" href="admin.html">Admin</a>
+        <a href="guide-utilisation.html">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <div class="notice-icon">!</div>
+      <div>
+        <strong>Protection administrative</strong><br>
+        Dans une vraie version, cette page doit être protégée par authentification, rôles d’accès, journalisation, chiffrement et hébergement souverain ou validé par l’État.
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h3>Espace Responsable Admin</h3>
+        <p>Les agents peuvent rechercher les demandes, sélectionner un dossier, changer le statut et rédiger la réponse visible par le citoyen.</p>
+      </div>
+      <span class="badge" id="count">0 dossier</span>
+    </div>
+
+    <div class="admin-layout">
+      <section class="panel">
+        <div class="panel-title">
+          <h3>Demandes</h3>
+          <span>File de traitement</span>
+        </div>
+        <div style="padding: 18px;">
+          <div class="toolbar">
+            <input id="search" placeholder="Rechercher nom, référence, courriel, province">
+            <select id="statusFilter">
+              <option value="all">Tous les statuts</option>
+              <option value="pending">Reçue</option>
+              <option value="review">En instruction</option>
+              <option value="approved">Réponse prête</option>
+              <option value="more">Pièces à compléter</option>
+              <option value="closed">Clôturée</option>
+            </select>
+          </div>
+          <div class="toolbar">
+            <button class="btn secondary" id="exportBtn" type="button">Exporter CSV</button>
+            <button class="btn danger" id="clearBtn" type="button">Vider la base locale</button>
+          </div>
+          <div class="requests" id="adminList"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">
+          <h3>Traitement</h3>
+          <span>Réponse au citoyen</span>
+        </div>
+        <div id="adminDetail" style="padding: 18px;">
+          <div class="empty">Sélectionnez une demande pour la traiter.</div>
+        </div>
+      </section>
+    </div>
+
+    <section style="margin-top: 28px;">
+      <div class="section-head">
+        <div>
+          <h3>Comment répondre aux demandes</h3>
+          <p>Le responsable ne doit pas écrire une décision vague. La réponse doit dire clairement l’état du dossier et l’action attendue.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h4>1. Vérifier</h4>
+          <p>Contrôler l’identité saisie, le motif, la province, les coordonnées et la cohérence générale du dossier.</p>
+        </article>
+        <article class="card">
+          <h4>2. Choisir le statut</h4>
+          <p>Utiliser “En instruction”, “Pièces à compléter”, “Réponse prête” ou “Clôturée” selon l’avancement réel.</p>
+        </article>
+        <article class="card">
+          <h4>3. Rédiger la réponse</h4>
+          <p>Écrire un message court, officiel, compréhensible et orienté action : compléter, attendre, retirer ou contacter le service.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>République Gabonaise · Prototype</span><span>Responsable admin</span></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

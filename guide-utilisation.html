@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide d’utilisation - Portail casier judiciaire Gabon</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="flag-strip"><span></span><span></span><span></span></div>
+  <div class="topline"><strong>Guide de remise</strong> Document à donner aux responsables pour tester et comprendre le prototype.</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/logo-gabon.svg" alt="Logo République Gabonaise">
+        <div><h1>République Gabonaise</h1><p>Service numérique du casier judiciaire</p></div>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="demande.html">Demande</a>
+        <a href="suivi.html">Suivi</a>
+        <a href="admin.html">Admin</a>
+        <a class="active" href="guide-utilisation.html">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <div>
+        <h3>Guide d’utilisation du prototype</h3>
+        <p>Ce guide explique comment présenter, tester et améliorer le portail avant un déploiement officiel.</p>
+      </div>
+      <button class="btn primary" onclick="window.print()">Imprimer le guide</button>
+    </div>
+
+    <section class="guide">
+      <article>
+        <h3>1. Objectif du portail</h3>
+        <p>Le portail sert à démontrer un parcours numérique pour les demandes liées au casier judiciaire : information citoyenne, dépôt de demande, référence de suivi, traitement par un responsable et réponse consultable en ligne.</p>
+        <p>Il ne délivre pas automatiquement un document officiel. La décision finale, la signature, la délivrance et l’authentification du document doivent rester sous le contrôle de l’administration gabonaise compétente.</p>
+      </article>
+
+      <article>
+        <h3>2. Pages disponibles</h3>
+        <ul>
+          <li><code>index.html</code> : page d’accueil institutionnelle avec logo, drapeau, présentation et accès rapides.</li>
+          <li><code>demande.html</code> : formulaire de dépôt de demande par le citoyen.</li>
+          <li><code>suivi.html</code> : page de suivi par référence de dossier.</li>
+          <li><code>admin.html</code> : espace responsable pour traiter les demandes et répondre.</li>
+          <li><code>guide-utilisation.html</code> : guide imprimable pour la démonstration.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>3. Parcours citoyen</h3>
+        <ol>
+          <li>Ouvrir la page <strong>Demande</strong>.</li>
+          <li>Remplir l’identité, les coordonnées, la province, le motif et le mode de réponse.</li>
+          <li>Cocher la confirmation de consentement.</li>
+          <li>Cliquer sur <strong>Enregistrer la demande</strong>.</li>
+          <li>Conserver la référence générée, par exemple <code>GAB-CJ-20260708-12345</code>.</li>
+          <li>Ouvrir la page <strong>Suivi</strong> et saisir cette référence.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>4. Parcours responsable admin</h3>
+        <ol>
+          <li>Ouvrir la page <strong>Admin</strong>.</li>
+          <li>Utiliser la recherche ou le filtre de statut pour retrouver une demande.</li>
+          <li>Cliquer sur <strong>Traiter</strong>.</li>
+          <li>Vérifier les informations du demandeur.</li>
+          <li>Choisir un statut : reçue, en instruction, pièces à compléter, réponse prête ou clôturée.</li>
+          <li>Utiliser un modèle de réponse ou rédiger un message personnalisé.</li>
+          <li>Cliquer sur <strong>Enregistrer la réponse</strong>.</li>
+          <li>Le citoyen peut ensuite consulter cette réponse depuis la page <strong>Suivi</strong>.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>5. Règles de réponse recommandées</h3>
+        <ul>
+          <li>Répondre avec des phrases courtes et officielles.</li>
+          <li>Ne jamais afficher publiquement des informations sensibles inutiles.</li>
+          <li>Indiquer clairement l’action attendue : attendre, compléter, se présenter, contacter le service.</li>
+          <li>Éviter les promesses de délai si le délai n’est pas validé par l’administration.</li>
+          <li>Garder une trace des changements de statut dans la vraie version.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>6. Points indispensables avant mise en production</h3>
+        <ul>
+          <li>Remplacer le logo prototype par l’emblème officiel fourni par l’État gabonais.</li>
+          <li>Brancher une vraie base de données serveur, pas le stockage local du navigateur.</li>
+          <li>Ajouter une authentification forte pour les responsables admin.</li>
+          <li>Créer des rôles : agent, superviseur, administrateur technique, auditeur.</li>
+          <li>Chiffrer les données sensibles en transit et au repos.</li>
+          <li>Ajouter un journal d’audit pour savoir qui a ouvert, modifié ou clôturé un dossier.</li>
+          <li>Définir une politique de conservation et suppression des données.</li>
+          <li>Valider juridiquement les champs, les mentions et le circuit administratif.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>7. Démonstration rapide</h3>
+        <p>Pour montrer le prototype à un responsable : ouvrir <code>index.html</code>, cliquer sur <strong>Demande</strong>, créer un dossier fictif, copier la référence, ouvrir <strong>Admin</strong>, traiter la demande, puis revenir sur <strong>Suivi</strong> pour voir la réponse côté citoyen.</p>
+      </article>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>République Gabonaise · Prototype</span><span>Guide d’utilisation</span></div></footer>
+</body>
+</html>

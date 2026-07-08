@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suivi de dossier - République Gabonaise</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="flag-strip"><span></span><span></span><span></span></div>
+  <div class="topline"><strong>Prototype institutionnel</strong> Suivi par référence de dossier.</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/logo-gabon.svg" alt="Logo République Gabonaise">
+        <div><h1>République Gabonaise</h1><p>Service numérique du casier judiciaire</p></div>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="demande.html">Demande</a>
+        <a class="active" href="suivi.html">Suivi</a>
+        <a href="admin.html">Admin</a>
+        <a href="guide-utilisation.html">Guide</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="section-head">
+      <div>
+        <h3>Suivre une demande</h3>
+        <p>Le citoyen saisit la référence obtenue après dépôt. La réponse affichée vient de l’espace responsable admin.</p>
+      </div>
+    </div>
+    <div class="workspace">
+      <article class="card">
+        <h4>Référence du dossier</h4>
+        <p>Exemple : GAB-CJ-20260708-12345</p>
+        <div class="track-box">
+          <label>Référence <input id="trackRef" placeholder="GAB-CJ-..."></label>
+          <button class="btn primary" id="trackBtn" type="button">Rechercher</button>
+        </div>
+        <div id="trackResult" class="empty">Aucun dossier recherché.</div>
+      </article>
+      <article class="card">
+        <h4>Statuts possibles</h4>
+        <p><span class="badge pending">Reçue</span> La demande a été enregistrée.</p>
+        <p><span class="badge review">En instruction</span> Un agent traite le dossier.</p>
+        <p><span class="badge more">Pièces à compléter</span> Une correction est nécessaire.</p>
+        <p><span class="badge approved">Réponse prête</span> Le service a préparé une réponse.</p>
+        <p><span class="badge closed">Clôturée</span> Le dossier est terminé.</p>
+      </article>
+    </div>
+  </main>
+  <footer><div class="footer-inner"><span>République Gabonaise · Prototype</span><span>Suivi citoyen</span></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
